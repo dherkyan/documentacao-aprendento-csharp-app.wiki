@@ -9,4 +9,4 @@ class PrimeiraClasse
 {
 }
 ```
-Após o nome classe temos as chaves de abertura`{` e fechamento`}` que representam o corpo da classe, onde podemos definir dados e comportamentos. O conteúdo no corpo da classe é denominado de membros.
+Após o nome classe temos as chaves de abertura e fechamento`{}` que representam o corpo da classe, onde podemos definir dados e comportamentos. O conteúdo no corpo da classe é denominado de membros.
