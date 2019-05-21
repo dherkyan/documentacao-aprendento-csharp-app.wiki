@@ -32,3 +32,7 @@ dotnet build --runtime win10-x64
 dotnet run
 ```
 
+
+
+
+[Documentação Oficial](https://docs.microsoft.com/pt-br/dotnet/core/tools/?tabs=netcore2x)
