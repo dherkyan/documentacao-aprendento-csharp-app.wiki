@@ -23,3 +23,12 @@ dotnet new console -o nome-do-projeto
 ``` #bin
 dotnet build --runtime win10-x64
 ```
+
+## dotnet run
+
+* Executa o projeto do diretório atual
+
+``` #bin
+dotnet run
+```
+
